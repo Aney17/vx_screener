@@ -1,15 +1,5 @@
 {
   "dates": {
-    "2026-08-24": {
-      "stock_count": 2471,
-      "sector_count": 11,
-      "archived_at": "2026-08-24T21:59:30.209712+00:00"
-    },
-    "2026-08-25": {
-      "stock_count": 2469,
-      "sector_count": 11,
-      "archived_at": "2026-08-25T21:58:29.967573+00:00"
-    },
     "2026-08-27": {
       "stock_count": 2469,
       "sector_count": 11,
@@ -279,6 +269,11 @@
       "stock_count": 2437,
       "sector_count": 11,
       "archived_at": "2026-11-21T02:44:45.610548+00:00"
+    },
+    "2026-11-24": {
+      "stock_count": 2435,
+      "sector_count": 11,
+      "archived_at": "2026-11-24T05:29:22.879644+00:00"
     }
   }
 }
