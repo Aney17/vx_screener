@@ -1,10 +1,5 @@
 {
   "dates": {
-    "2026-09-11": {
-      "stock_count": 2463,
-      "sector_count": 11,
-      "archived_at": "2026-09-11T23:34:01.512898+00:00"
-    },
     "2026-09-15": {
       "stock_count": 2462,
       "sector_count": 11,
@@ -264,6 +259,11 @@
       "stock_count": 2426,
       "sector_count": 11,
       "archived_at": "2026-12-10T09:56:52.691338+00:00"
+    },
+    "2026-12-12": {
+      "stock_count": 2425,
+      "sector_count": 11,
+      "archived_at": "2026-12-12T11:25:38.264707+00:00"
     }
   }
 }
