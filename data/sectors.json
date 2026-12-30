@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:55:50.731563+00:00",
+  "generated_at": "2026-12-30T02:05:32.977825+00:00",
   "benchmark": "SPY",
   "windows": [
     "daily",
@@ -126,9 +126,9 @@
         "semiannual": -6.74,
         "yearly": 5.35
       },
-      "breadth_pct_outperforming": 40.8,
+      "breadth_pct_outperforming": 40.6,
       "rs_rank": 5,
-      "breadth_stock_count": 316
+      "breadth_stock_count": 315
     },
     {
       "ticker": "VIS",
