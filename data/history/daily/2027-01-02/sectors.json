@@ -1,0 +1,278 @@
+{
+  "generated_at": "2027-01-02T02:09:25.276225+00:00",
+  "benchmark": "SPY",
+  "windows": [
+    "daily",
+    "weekly",
+    "monthly",
+    "quarterly",
+    "semiannual",
+    "yearly"
+  ],
+  "sectors": [
+    {
+      "ticker": "VDE",
+      "sector": "Energy",
+      "last_close": 173.47,
+      "raw_return": {
+        "daily": 0.21,
+        "weekly": 1.87,
+        "monthly": -0.3,
+        "quarterly": -0.52,
+        "semiannual": 16.81,
+        "yearly": 40.52
+      },
+      "relative_strength": {
+        "daily": 1.07,
+        "weekly": 3.43,
+        "monthly": 1.52,
+        "quarterly": 4.72,
+        "semiannual": 19.57,
+        "yearly": 31.98
+      },
+      "breadth_pct_outperforming": 40.4,
+      "rs_rank": 1,
+      "breadth_stock_count": 109
+    },
+    {
+      "ticker": "VHT",
+      "sector": "Health Care",
+      "last_close": 332.95,
+      "raw_return": {
+        "daily": -0.53,
+        "weekly": -0.37,
+        "monthly": -0.41,
+        "quarterly": 7.44,
+        "semiannual": 8.92,
+        "yearly": 16.88
+      },
+      "relative_strength": {
+        "daily": 0.33,
+        "weekly": 1.15,
+        "monthly": 1.41,
+        "quarterly": 13.09,
+        "semiannual": 11.49,
+        "yearly": 9.78
+      },
+      "breadth_pct_outperforming": 41.8,
+      "rs_rank": 2,
+      "breadth_stock_count": 400
+    },
+    {
+      "ticker": "VDC",
+      "sector": "Consumer Staples",
+      "last_close": 240.3,
+      "raw_return": {
+        "daily": -0.29,
+        "weekly": -0.51,
+        "monthly": -1.8,
+        "quarterly": 11.44,
+        "semiannual": 5.85,
+        "yearly": 16.12
+      },
+      "relative_strength": {
+        "daily": 0.56,
+        "weekly": 1.01,
+        "monthly": -0.0,
+        "quarterly": 17.31,
+        "semiannual": 8.35,
+        "yearly": 9.07
+      },
+      "breadth_pct_outperforming": 32.3,
+      "rs_rank": 3,
+      "breadth_stock_count": 99
+    },
+    {
+      "ticker": "VGT",
+      "sector": "Information Technology",
+      "last_close": 106.07,
+      "raw_return": {
+        "daily": -1.33,
+        "weekly": -2.12,
+        "monthly": -1.93,
+        "quarterly": -16.43,
+        "semiannual": -7.31,
+        "yearly": 11.98
+      },
+      "relative_strength": {
+        "daily": -0.48,
+        "weekly": -0.63,
+        "monthly": -0.13,
+        "quarterly": -12.03,
+        "semiannual": -5.11,
+        "yearly": 5.18
+      },
+      "breadth_pct_outperforming": 41.0,
+      "rs_rank": 4,
+      "breadth_stock_count": 315
+    },
+    {
+      "ticker": "VNQ",
+      "sector": "Real Estate",
+      "last_close": 94.81,
+      "raw_return": {
+        "daily": -1.34,
+        "weekly": -2.19,
+        "monthly": 0.65,
+        "quarterly": 7.21,
+        "semiannual": -1.62,
+        "yearly": 10.2
+      },
+      "relative_strength": {
+        "daily": -0.5,
+        "weekly": -0.7,
+        "monthly": 2.5,
+        "quarterly": 12.86,
+        "semiannual": 0.71,
+        "yearly": 3.51
+      },
+      "breadth_pct_outperforming": 42.0,
+      "rs_rank": 5,
+      "breadth_stock_count": 138
+    },
+    {
+      "ticker": "VIS",
+      "sector": "Industrials",
+      "last_close": 316.78,
+      "raw_return": {
+        "daily": -1.52,
+        "weekly": -2.1,
+        "monthly": -2.46,
+        "quarterly": -1.85,
+        "semiannual": -10.31,
+        "yearly": 6.22
+      },
+      "relative_strength": {
+        "daily": -0.67,
+        "weekly": -0.61,
+        "monthly": -0.67,
+        "quarterly": 3.32,
+        "semiannual": -8.18,
+        "yearly": -0.23
+      },
+      "breadth_pct_outperforming": 40.2,
+      "rs_rank": 6,
+      "breadth_stock_count": 388
+    },
+    {
+      "ticker": "VAW",
+      "sector": "Materials",
+      "last_close": 214.81,
+      "raw_return": {
+        "daily": -0.15,
+        "weekly": -1.15,
+        "monthly": -4.22,
+        "quarterly": -0.75,
+        "semiannual": -6.81,
+        "yearly": 4.22
+      },
+      "relative_strength": {
+        "daily": 0.7,
+        "weekly": 0.36,
+        "monthly": -2.47,
+        "quarterly": 4.48,
+        "semiannual": -4.61,
+        "yearly": -2.11
+      },
+      "breadth_pct_outperforming": 25.9,
+      "rs_rank": 7,
+      "breadth_stock_count": 112
+    },
+    {
+      "ticker": "VPU",
+      "sector": "Utilities",
+      "last_close": 183.91,
+      "raw_return": {
+        "daily": -0.92,
+        "weekly": -1.65,
+        "monthly": -2.15,
+        "quarterly": 7.77,
+        "semiannual": -5.53,
+        "yearly": 1.55
+      },
+      "relative_strength": {
+        "daily": -0.07,
+        "weekly": -0.15,
+        "monthly": -0.36,
+        "quarterly": 13.45,
+        "semiannual": -3.3,
+        "yearly": -4.62
+      },
+      "breadth_pct_outperforming": 35.4,
+      "rs_rank": 8,
+      "breadth_stock_count": 65
+    },
+    {
+      "ticker": "VOX",
+      "sector": "Communication Services",
+      "last_close": 192.84,
+      "raw_return": {
+        "daily": -0.46,
+        "weekly": -2.24,
+        "monthly": 3.37,
+        "quarterly": 2.26,
+        "semiannual": 3.04,
+        "yearly": -0.11
+      },
+      "relative_strength": {
+        "daily": 0.39,
+        "weekly": -0.75,
+        "monthly": 5.26,
+        "quarterly": 7.65,
+        "semiannual": 5.47,
+        "yearly": -6.18
+      },
+      "breadth_pct_outperforming": 57.3,
+      "rs_rank": 9,
+      "breadth_stock_count": 103
+    },
+    {
+      "ticker": "VFH",
+      "sector": "Financials",
+      "last_close": 131.48,
+      "raw_return": {
+        "daily": -0.9,
+        "weekly": -1.19,
+        "monthly": -3.8,
+        "quarterly": 1.29,
+        "semiannual": -2.7,
+        "yearly": -0.53
+      },
+      "relative_strength": {
+        "daily": -0.05,
+        "weekly": 0.31,
+        "monthly": -2.04,
+        "quarterly": 6.63,
+        "semiannual": -0.4,
+        "yearly": -6.58
+      },
+      "breadth_pct_outperforming": 17.6,
+      "rs_rank": 10,
+      "breadth_stock_count": 414
+    },
+    {
+      "ticker": "VCR",
+      "sector": "Consumer Discretionary",
+      "last_close": 384.88,
+      "raw_return": {
+        "daily": -0.72,
+        "weekly": -1.64,
+        "monthly": -4.33,
+        "quarterly": 5.62,
+        "semiannual": -2.26,
+        "yearly": -2.24
+      },
+      "relative_strength": {
+        "daily": 0.13,
+        "weekly": -0.14,
+        "monthly": -2.58,
+        "quarterly": 11.19,
+        "semiannual": 0.05,
+        "yearly": -8.17
+      },
+      "breadth_pct_outperforming": 30.8,
+      "rs_rank": 11,
+      "breadth_stock_count": 276
+    }
+  ]
+}
